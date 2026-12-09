@@ -1,0 +1,26 @@
+services:
+  raft-studio:
+    build: .
+    container_name: refund-raft-studio
+    ports:
+      - "8089:8089"
+    environment:
+      - OLLAMA_URL=http://host.docker.internal:11434
+      - HF_HOME=/root/.cache/huggingface
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - hf_cache:/root/.cache/huggingface
+      - ./refund-chroma-db:/app/refund-chroma-db
+      - ./refund-student-lora:/app/refund-student-lora
+      - ./refund-student-standalone:/app/refund-student-standalone
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+volumes:
+  hf_cache:
