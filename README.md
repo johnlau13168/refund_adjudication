@@ -1,13 +1,12 @@
+
+
 # 🛡️ Refund Adjudication Studio: Air-Gapped RAFT (RAG + QLoRA) Ablation Platform
 
-<video src="RAG_LoRA.mp4" controls width="100%"></video>
 
-[![Watch Demo](https://shields.io▶_Watch_End--to--End_Demo-RAG__LoRA.mp4-blue?style=for-the-badge)](RAG_LoRA.mp4)
-![Python](https://shields.io)
-![PyTorch](https://shields.io)
-![HuggingFace](https://shields.io)
-![ChromaDB](https://shields.io)
-![Docker](https://shields.io)
+
+
+
+
 
 
 > **🎥 Demo Walkthrough:** Click **[`RAG LoRA.mp4`](./RAG%20LoRA.mp4)** above to watch the full 5-stage pipeline run locally on an **NVIDIA RTX 3070 Ti**—from seeding conflicting refund policies and training a 4-bit QLoRA Student model to toggling **RAG** and **LoRA** independently in real time.
